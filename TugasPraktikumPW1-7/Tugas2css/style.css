@@ -1,0 +1,87 @@
+/* Styling dasar */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    text-align: center; /* Untuk tampilan header/footer yang simpel */
+}
+
+/* Ketentuan 1: Background berbeda untuk setiap tag */
+
+/* HEADER */
+header {
+    background-color: #f0f0f0; /* Warna latar belakang */
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+header ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+header a {
+    text-decoration: none;
+    color: #333;
+}
+
+/* NAV - Ketentuan 2 (Flexbox) */
+nav {
+    background-color: #6a5acd; /* Warna latar belakang NAV */
+    color: white;
+    padding: 10px 20px;
+    display: flex; /* Menggunakan Flexbox */
+    justify-content: space-between; /* Untuk meletakkan logo di kiri dan menu di kanan */
+    align-items: center;
+    border: 1px solid #483d8b;
+}
+
+#logo {
+    font-weight: bold;
+    font-size: 1.5em;
+    padding: 5px;
+    background-color: #8a2be2; /* Warna latar belakang logo */
+}
+
+#menu a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+/* SECTION - Ketentuan 3 & 4 (Grid) */
+section {
+    background-color: #fffacd; /* Warna latar belakang SECTION */
+    padding: 20px;
+    display: grid; /* Menggunakan Grid untuk layout */
+    /* Membuat dua kolom: 70% untuk article, 30% untuk aside */
+    grid-template-columns: 3fr 1fr; /* Atau 70% 30% */
+    gap: 20px;
+    min-height: 300px; /* Tinggi minimum untuk demonstrasi */
+    border: 1px solid #daa520;
+}
+
+/* ARTICLE */
+article {
+    background-color: #f5deb3; /* Warna latar belakang ARTICLE */
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #d2b48c;
+}
+
+/* ASIDE */
+aside {
+    background-color: #faebd7; /* Warna latar belakang ASIDE */
+    padding: 15px;
+    text-align: left;
+    border: 1px solid #deb887;
+}
+
+/* FOOTER */
+footer {
+    background-color: #333; /* Warna latar belakang FOOTER */
+    color: white;
+    padding: 10px;
+    border: 1px solid #1c1c1c;
+}

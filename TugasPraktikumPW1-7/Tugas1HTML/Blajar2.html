@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Formulir Mahasiswa</title>
+<style>
+    /* Styling untuk Formulir */
+    body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+    form {
+        width: 700px; /* Lebar formulir disesuaikan */
+        margin: 20px auto;
+        border: 1px solid black;
+        padding: 20px;
+    }
+    fieldset {
+        margin-bottom: 20px;
+        border: 1px solid #ccc;
+        padding: 10px 20px;
+    }
+    legend {
+        font-weight: bold;
+        font-size: 1.1em;
+        padding: 0 10px;
+    }
+    .form-group {
+        display: flex; /* Menggunakan Flexbox untuk perataan */
+        align-items: center;
+        margin-bottom: 10px;
+    }
+    label {
+        width: 150px; /* Lebar label yang tetap */
+        text-align: left;
+        margin-right: 10px;
+    }
+    input[type="text"], textarea {
+        flex-grow: 1; /* Input/textarea mengambil sisa ruang */
+        padding: 5px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+    }
+    /* Styling khusus untuk input pendek (NPM, Kelas, Kode Pos) */
+    .short-input {
+        width: 200px;
+        flex-grow: 0;
+    }
+    /* Styling untuk radio/checkbox group */
+    .input-group {
+        display: flex;
+        gap: 20px;
+    }
+</style>
+</head>
+<body>
+
+<form action="#" method="POST"> <h2>Form Mahasiswa</h2>
+
+    <fieldset>
+        <legend>Data Mahasiswa</legend>
+
+        <div class="form-group">
+            <label for="nama">Nama</label>
+            : <input type="text" id="nama" name="nama" required>
+        </div>
+
+        <div class="form-group">
+            <label for="npm">NPM</label>
+            : <input type="text" id="npm" name="npm" class="short-input" required>
+        </div>
+
+        <div class="form-group">
+            <label for="kelas">Kelas</label>
+            : <input type="text" id="kelas" name="kelas" class="short-input">
+        </div>
+
+        <div class="form-group">
+            <label>Jenis Kelamin</label>
+            : <div class="input-group">
+                <input type="radio" id="pria" name="jenis_kelamin" value="Pria">
+                <label for="pria">Pria</label>
+                <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita">
+                <label for="wanita">Wanita</label>
+              </div>
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Tempat Tinggal Mahasiswa</legend>
+
+        <div class="form-group">
+            <label for="alamat">Alamat</label>
+            : <textarea id="alamat" name="alamat" rows="4"></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="kecamatan">Kecamatan</label>
+            : <input type="text" id="kecamatan" name="kecamatan" class="short-input">
+        </div>
+
+        <div class="form-group">
+            <label for="kab_kota">Kabupaten/Kotamadya</label>
+            : <input type="text" id="kab_kota" name="kab_kota" class="short-input">
+        </div>
+
+        <div class="form-group">
+            <label for="provinsi">Provinsi</label>
+            : <input type="text" id="provinsi" name="provinsi" class="short-input">
+        </div>
+
+        <div class="form-group">
+            <label for="kode_pos">Kode Pos</label>
+            : <input type="text" id="kode_pos" name="kode_pos" class="short-input">
+        </div>
+    </fieldset>
+
+    <fieldset>
+        <legend>Lain-lainnya</legend>
+
+        <div class="form-group">
+            <label>Bahasa Pemrograman</label>
+            : <div class="input-group">
+                <input type="checkbox" id="cplus" name="bahasa[]" value="C/C++"> <label for="cplus">C/C++</label>
+                <input type="checkbox" id="golang" name="bahasa[]" value="Go Lang"> <label for="golang">Go Lang</label>
+                <input type="checkbox" id="python" name="bahasa[]" value="Python"> <label for="python">Python</label>
+                <input type="checkbox" id="lainnya1" name="bahasa[]" value="Lainnya"> <label for="lainnya1">Lainnya</label>
+              </div>
+        </div>
+        <div class="form-group">
+             <label></label> : <div class="input-group">
+                <input type="checkbox" id="php" name="bahasa[]" value="PHP"> <label for="php">PHP</label>
+                <input type="checkbox" id="javascript" name="bahasa[]" value="Javascript"> <label for="javascript">Javascript</label>
+                <input type="checkbox" id="ruby" name="bahasa[]" value="Ruby"> <label for="ruby">Ruby</label>
+              </div>
+        </div>
+
+        <div class="form-group">
+            <label>Kegiatan</label>
+            : <div class="input-group">
+                <input type="checkbox" id="kemahasiswaan" name="kegiatan[]" value="Organisasi Kemahasiswaan"> <label for="kemahasiswaan">Organisasi Kemahasiswaan</label>
+                <input type="checkbox" id="olahraga" name="kegiatan[]" value="Bidang Olahraga"> <label for="olahraga">Bidang Olahraga</label>
+                <input type="checkbox" id="lainnya2" name="kegiatan[]" value="Lainnya"> <label for="lainnya2">Lainnya</label>
+              </div>
+        </div>
+        <div class="form-group">
+             <label></label> : <div class="input-group">
+                <input type="checkbox" id="luarkampus" name="kegiatan[]" value="Organisasi di Luar Kampus"> <label for="luarkampus">Organisasi di Luar Kampus</label>
+                <input type="checkbox" id="seni" name="kegiatan[]" value="Bidang Seni"> <label for="seni">Bidang Seni</label>
+              </div>
+        </div>
+
+    </fieldset>
+
+    <div>
+        <input type="reset" value="Reset">
+        <input type="submit" value="Submit">
+    </div>
+
+</form>
+
+</body>
+</html>

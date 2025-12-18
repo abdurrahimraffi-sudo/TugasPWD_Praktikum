@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    min-height: 2500px;
+    background: linear-gradient(to bottom, #1a1a1a, #444); /* gradasi hitam ke abu */
+    color: #f4f4f4;
+}
+
+.page-header {
+    background: linear-gradient(to right, #000, #333); /* gradasi hitam ke abu gelap */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.content {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.long-section {
+    height: 500px;
+    background: linear-gradient(to bottom right, #2b2b2b, #666); /* gradasi abu gelap ke abu muda */
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    color: #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#scrollToTopBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(to bottom right, #000, #555); /* gradasi hitam ke abu */
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+    line-height: 50px;
+    text-align: center;
+    cursor: pointer;
+    z-index: 1000;
+
+    opacity: 0;
+    transition: opacity 0.3s, background 0.3s;
+    pointer-events: none;
+}
+
+#scrollToTopBtn.show {
+    opacity: 0.8;
+    pointer-events: auto;
+}
+
+#scrollToTopBtn:hover {
+    opacity: 1 !important;
+    background: linear-gradient(to bottom right, #111, #777); /* gradasi lebih terang saat hover */
+}
+
+html {
+    scroll-behavior: smooth;
+}
